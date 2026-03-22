@@ -1,4 +1,4 @@
-<h1 align="center">👋 Meu nome é Antonio, porém pode me Nefa</h1>
+<h1 align="center">👋 My name is Antonio, but you can call me Nefa</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?color=00F7FF&size=28&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+in+progress;Java+%7C+JavaScript+%7C+MySQL;Always+learning+new+things"/>
@@ -15,15 +15,15 @@
 
 ---
 
-## 🧠 Sobre mim
+## 🧠 About Me
 
-* 💻 Desenvolvedor em evolução
-* 🚀 Foco total em me tornar Full-Stack
-* 📚 Sempre aprendendo novas tecnologias
+- 💻 Developer in progress  
+- 🚀 Fully focused on becoming a Full-Stack Developer  
+- 📚 Always learning new technologies  
 
 ---
 
-## 🚀 Tecnologias
+## 🚀 Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,html,css,mysql,git,github" />
@@ -31,7 +31,7 @@
 
 ---
 
-## 📊 Estatísticas
+## 📊 Stats
 
 <p align="center">
   <img height="150em" src="https://github-readme-stats.vercel.app/api?username=Nefaas&show_icons=true&theme=tokyonight" />
@@ -40,29 +40,15 @@
 
 ---
 
-## 🌐 Contato
+## 🌐 Contact
 
 <p align="center">
   <a href="https://github.com/Nefaas">
     <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+  <a href="https://www.linkedin.com/in/antonio-melo-292b733b8">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
 </p>
 
 ---
-
-
-
-<!--
-**Nefaas/Nefaas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
